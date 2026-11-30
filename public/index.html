@@ -113,7 +113,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:300;display:flex;align-items:cen
 .rov{position:absolute;inset:0;background:linear-gradient(to right,rgba(13,13,14,.78) 0%,rgba(13,13,14,.25) 55%,transparent 100%);pointer-events:none}
 .rob{position:absolute;bottom:0;left:0;right:0;height:50%;background:linear-gradient(to top,var(--bg),transparent);pointer-events:none}
 
-.slide-info{position:absolute;bottom:9rem;right:2.5rem;text-align:right;z-index:10}
+/* own layer, so phones draw the label before its slide arrives instead of after */
+.slide-info{position:absolute;bottom:9rem;right:2.5rem;text-align:right;z-index:10;will-change:transform}
 
 .hero{position:absolute;top:50%;left:2.5rem;transform:translateY(-50%);z-index:10;max-width:528px}
 /* short viewports: anchor hero from bottom so it doesn't overlap slider controls */
